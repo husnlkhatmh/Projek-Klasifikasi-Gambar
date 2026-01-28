@@ -9,7 +9,7 @@ Dalam proyek ini dilakukan klasifikasi pada gambar buah-buahan menggunkan transf
 * Strawberry
 
 # Link dataset :
-https://www.kaggle.com/datasets/marquis03/flower-classification
+https://www.kaggle.com/datasets/utkarshsaxenadn/fruits-classification
 
 Dataset tersebut terdiri dari 10.000 gambar yang dibagi menjadi 5 kelas yang di masing-masing kelas terdiri dari 2.000 gambar. 
 
